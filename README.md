@@ -1,5 +1,5 @@
 ## Jpeg prediction extention of  baseline jpeg
-Shows primitive prediction have varying compression results, depending on light conditions - adaptive prediction (related to direction) helps adapting to different light conditions.
+Shows primitive prediction have varying compression results, depending on light conditions - adaptive prediction (related to direction) seems to be the best option.
 
 ## Jpeg from information theoretical perspective
 
