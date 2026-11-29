@@ -1,3 +1,7 @@
+## Jpeg from information theoretical perspective
+
+Identifies information theoretical weaknesses in JPEG baseline (from 1992) and show how modern solutions (including modern JPEG) fills that gap.
+
 ## Cluster overview (>1000 pages about 200 existing clustering algorithms, containing at least 400 new mathematical results in computer science)
 
 Corresponding monograph compiler:
