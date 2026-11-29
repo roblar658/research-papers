@@ -1,3 +1,7 @@
+## Jpeg prediction extention of  baseline jpeg
+Shows primitive prediction damage compression, but adaptive prediction (concerning) direction
+helps.
+
 ## Jpeg from information theoretical perspective
 
 Identifies information theoretical weaknesses in JPEG baseline (from 1992) and show how modern solutions (including modern JPEG) fills that gap.
