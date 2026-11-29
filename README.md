@@ -1,5 +1,5 @@
 ## Jpeg prediction extention of  baseline jpeg
-Shows primitive prediction damage compression, but adaptive prediction (concerning) direction
+Shows primitive prediction damage compression, but adaptive prediction (concerning direction)
 helps.
 
 ## Jpeg from information theoretical perspective
