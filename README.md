@@ -1,3 +1,5 @@
+## Handling static 8x8 block weakness jpeg using quad tree
+Shows one always should use a quad tree to dynamically set block sizes.
 ## Jpeg prediction extention of  baseline jpeg
 Shows primitive prediction have varying compression results, depending on light conditions - adaptive prediction (related to direction) seems to be the best option.
 
