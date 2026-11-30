@@ -1,3 +1,5 @@
+## Paired comparisions of [quad tree of block sizes + intra prediction] and [only quad tree]
+Shows [quad tree of block sizes + intra prediction] seems to always be the better choice.
 ## Handling static 8x8 block weakness in baseline jpeg using quad tree
 Shows one always should use a quad tree to dynamically set block sizes.
 ## Jpeg prediction extention of  baseline jpeg
