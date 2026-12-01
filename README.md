@@ -3,8 +3,7 @@ Rudin ocher fatimi combined with Chambolle’s dual projection and Nesterov
 acceleration (FISTA), adaptive momentum restart, and a damped log-secant Morozov discrepancy
 controller.
 
-Also gives directions to litterature, where other authuors may have found improvment - special relating to
-periodic noise and uniform noise
+Also gives directions to litterature, where other authuors may have found improvment - improvement of handling periodic noise and uniform noise
 ## Paired comparisions of [quad tree of block sizes + intra prediction] and [only quad tree]
 Shows [quad tree of block sizes + intra prediction] seems to always be the better choice.
 ## Handling static 8x8 block weakness in baseline jpeg using quad tree
