@@ -1,3 +1,6 @@
+## Improved version of ROF, with blind picking of different ROF models
+Using noise statistics to choose the right ROF models, for better denoising results.
+
 ## Overview of rudin ocher fatimi, for improved denoising
 Rudin ocher fatimi combined with Chambolle’s dual projection and Nesterov
 acceleration (FISTA), adaptive momentum restart, and a damped log-secant Morozov discrepancy
