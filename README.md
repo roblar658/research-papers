@@ -1,3 +1,7 @@
+## Overview of rudin ocher fatimi, for improved denoising
+Rudin ocher fatimi combined with Chambolle’s dual projection and Nesterov
+acceleration (FISTA), adaptive momentum restart, and a damped log-secant Morozov discrepancy
+controller
 ## Paired comparisions of [quad tree of block sizes + intra prediction] and [only quad tree]
 Shows [quad tree of block sizes + intra prediction] seems to always be the better choice.
 ## Handling static 8x8 block weakness in baseline jpeg using quad tree
