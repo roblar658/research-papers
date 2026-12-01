@@ -7,8 +7,8 @@ acceleration (FISTA), adaptive momentum restart, and a damped log-secant Morozov
 controller.
 
 Also gives directions to litterature, where other authuors may have found improvments - improvement of handling periodic noise and uniform noise
-## Paired comparisions of [quad tree of block sizes + intra prediction] and [only quad tree]
-Shows [quad tree of block sizes + intra prediction] seems to always be the better choice.
+## Paired comparisions of [quad tree of block sizes + intra prediction] and [only quad tree] jpeg
+Shows [quad tree of block sizes + intra prediction], in jpeg, seems to always be the better choice.
 ## Handling static 8x8 block weakness in baseline jpeg using quad tree
 Shows one always should use a quad tree to dynamically set block sizes.
 ## Jpeg prediction extention of  baseline jpeg
