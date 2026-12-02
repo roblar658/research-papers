@@ -1,5 +1,9 @@
-## Improved version of ROF, with blind picking of different ROF models
-Using noise statistics, to choose the right ROF models, for better denoising results.
+## Several documents of improved version of ROF, with blind picking of different ROF models
+Using noise statistics, to choose the right ROF models, for better denoising results. 
+
+Not perfect in high noise scenarios, for some types of noise.
+
+Is tested in both light and dark contexts.
 
 ## Overview of rudin ocher fatimi, for improved denoising
 Rudin ocher fatimi combined with Chambolle’s dual projection and Nesterov
