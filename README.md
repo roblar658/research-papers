@@ -1,4 +1,4 @@
-## Improvement work on new baseline adaptive arimetic+prediction+quadtree
+## Improvement work on new jpeg baseline; adaptive arimetic+prediction+quadtree
 Results: Got improvement wiht MSE-Optimal RDOQ, Chroma-from-Luma
 Prediction, and Unified Pure-Binary CABAC (better arimethic, instead of pure adaptive arimetic)
 
