@@ -1,3 +1,9 @@
+## What should huffman be replaced with in JPEG baseline (1992)?
+Document that compares huffman with other approaches, like  Fibonacci, Exp-Golomb, Golomb-Rice,
+Adaptive Arithmetic, and rANS.
+
+Results shows Adaptive ariithmetics is the best choice.
+
 ## Several documents of improved version of ROF, with blind picking of different ROF models
 Using noise statistics, to choose the right ROF models, for better denoising results. 
 
