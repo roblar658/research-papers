@@ -1,6 +1,6 @@
 ## Improvement work on new jpeg baseline; adaptive arimetic+prediction+quadtree
 Results: Got improvement wiht MSE-Optimal RDOQ, Chroma-from-Luma
-Prediction, and Unified Pure-Binary CABAC (better arimethic, instead of pure adaptive arimetic)
+Prediction, and Unified Pure-Binary CABAC (better arimethic coding, instead of pure adaptive arimetic coding)
 
 ## What should huffman be replaced with in JPEG baseline (1992)?
 Document that compares huffman with other approaches, like  Fibonacci, Exp-Golomb, Golomb-Rice,
