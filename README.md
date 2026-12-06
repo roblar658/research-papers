@@ -1,3 +1,6 @@
+## Anomality in vidoes, using delta huffman and EMA smoothing
+ Anomality in vidoes, using delta huffman and EMA smoothing
+ 
 ## Improvement work on new jpeg baseline; adaptive arimetic+prediction+quadtree
 Results: Got improvement wiht MSE-Optimal RDOQ, Chroma-from-Luma
 Prediction, and Unified Pure-Binary CABAC (better arimethic coding, instead of pure adaptive arimetic coding)
