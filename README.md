@@ -1,3 +1,10 @@
+## Effect of batching sequential images inside one image, while using delta huffman and EMA smoothing
+
+Normal image only use 8 bits (0-255), rest of values can be used for other stuff.
+can store number like 10104, that contains more information, without need of using a extra channel (like alpha)
+
+Results: storing 2 sequential (and somethimes 4 sequential images) inside 1 image gives the best results, but 8 images degrades compression and throughtput of server/client communcation.
+
 ## Finding anomality in vidoes using delta huffman and EMA smoothing
  Finding anomality in videos using delta huffman and EMA smoothing
  
