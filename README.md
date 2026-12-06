@@ -1,5 +1,5 @@
-## Anomality in vidoes, using delta huffman and EMA smoothing
- Anomality in vidoes, using delta huffman and EMA smoothing
+## Finding anomality in vidoes using delta huffman and EMA smoothing
+ Finding anomality in videos using delta huffman and EMA smoothing
  
 ## Improvement work on new jpeg baseline; adaptive arimetic+prediction+quadtree
 Results: Got improvement wiht MSE-Optimal RDOQ, Chroma-from-Luma
