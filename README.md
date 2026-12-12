@@ -1,4 +1,4 @@
-## Effect of different wavelets, compared to W3. CDF 9/7 (JPEG2000) + CVD-MAC and CVD-DCT + CVD-MAC
+## Effect of different wavelets, compared to CVD-DCT + CVD-MAC
 
 Results shows W3. CDF 9/7 (JPEG2000) + CVD-MAC and W2. CDF 5/3 (LeGall) + CVD-MAC is far better than CVD-DCT + CVD-MAC.
 
